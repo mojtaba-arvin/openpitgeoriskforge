@@ -14,7 +14,7 @@ These journeys describe workflows to validate with a real mine operator. They ar
 ## 2. Understand a sensor observation
 
 1. A technician or authorized reviewer selects a sensor and observation window.
-2. The reviewer sees source identity, event time, ingest time, units, spatial reference, calibration context, and quality flags.
+2. The reviewer sees instrument identity, event time, ingest time, units, spatial reference, calibration context, and quality flags.
 3. Missing, stale, reset, drifting, or invalid readings remain explicit.
 4. The reviewer can distinguish a sensor-health issue from a possible physical change.
 
