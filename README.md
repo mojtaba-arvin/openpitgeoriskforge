@@ -4,7 +4,7 @@
 
 OpenPitGeoRiskForge is a proposed, site-specific workspace for bringing mine-authorized slope-monitoring observations and operational context together. It is intended to help qualified geotechnical and HSE professionals review ground-movement trends, sensor health, uncertainty, and evidence-backed warning candidates.
 
-<text>**Current status:** discovery and product-boundary documentation only. This concept is not approved for implementation, site-data processing, operational alerts, or autonomous actions. No mine operator, pilot site, accountable geotechnical authority, approved TARP, or validated acceptance protocol is confirmed.</text>
+**Current status:** discovery and product-boundary documentation only. This concept is not approved for implementation, site-data processing, operational alerts, or autonomous actions. No mine operator, pilot site, accountable geotechnical authority, approved TARP, or validated acceptance protocol is confirmed.</text>
 
 ## The problem
 
