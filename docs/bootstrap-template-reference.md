@@ -172,7 +172,7 @@ Preview requires read access. Applying requires destination Contents:write, Work
 
 ## Manifest lifecycle and shared baseline updates
 
-The manifest is versioned independently from the engineering policy. See [the v2 schema](../bootstrap-manifest.schema.json), [the v1 migration schema](../bootstrap-manifest-v1.schema.json), and [the observed snapshot schema](bootstrap-observed-state.schema.json).
+The manifest is versioned independently from the engineering policy. See [the v2 schema](../bootstrap-manifest.schema.json), [the v1 migration schema](../bootstrap-manifest-v1.schema.json), and [the observed snapshot schema](../bootstrap-observed-state.schema.json).
 
 Validate the current manifest with `python3 scripts/github-repository-bootstrap/manifest_state.py validate` or `make manifest-validate`. Legacy schema-v1 manifests can be migrated with `python3 scripts/github-repository-bootstrap/manifest_state.py migrate --manifest bootstrap-manifest.json` to preview the v2 result; add `--write` only after review.
 
